@@ -1,0 +1,7 @@
+{
+  "label": "SplashBox",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "2D physics and fluid sandbox"
+}
